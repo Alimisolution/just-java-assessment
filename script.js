@@ -18,6 +18,15 @@ close.addEventListener('click', () => {
     Navlinks.classList.add('hidden');
     humburger.classList.remove('hidden');
     close.classList.add('hidden');
+
+     isOpen = false;
+  serviceDropdown.classList.add(
+    "opacity-0",
+    "scale-95",
+    "-translate-y-3",
+    "pointer-events-none"
+  );
+  serviceIcon.classList.remove("rotate-180");
 })
 
 
