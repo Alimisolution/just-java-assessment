@@ -4,6 +4,10 @@ const close = document.querySelector('.close');
 const serviceBtn = document.getElementById("serviceBtn");
 const serviceDropdown = document.getElementById("serviceDropdown");
 const serviceIcon = document.getElementById("serviceIcon");
+const editHeroBtn = document.getElementById("editHeroBtn");
+const heroText = document.getElementById("heroText");
+const editTestimonialBtn = document.getElementById("editTestimonialBtn");
+const testimonials = document.querySelectorAll(".testimonialText");
 
 let isOpen = false;
 
@@ -54,5 +58,32 @@ serviceBtn.addEventListener("click", () => {
 
     serviceIcon.classList.remove("rotate-180");
   }
+});
+
+let heroEdit = false;
+
+editHeroBtn.addEventListener("click", () => {
+  heroEdit = !heroEdit;
+  heroText.contentEditable = heroEdit;
+
+  editHeroBtn.textContent = heroEdit ? "Save Text" : "Edit Text";
+  heroText.classList.toggle("outline", heroEdit);
+});
+
+
+
+let testimonialEdit = false;
+
+editTestimonialBtn.addEventListener("click", () => {
+  testimonialEdit = !testimonialEdit;
+
+  testimonials.forEach(text => {
+    text.contentEditable = testimonialEdit;
+    text.classList.toggle("outline", testimonialEdit);
+  });
+
+  editTestimonialBtn.textContent = testimonialEdit
+    ? "Save Testimonials"
+    : "Edit Testimonials";
 });
 

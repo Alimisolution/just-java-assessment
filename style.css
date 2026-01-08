@@ -5,3 +5,8 @@
 body{
     background-color: #EEF2F7;
 }
+[contenteditable="true"] {
+  outline: 2px dashed #255bec;
+  padding: 4px;
+  border-radius: 4px;
+}
